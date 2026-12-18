@@ -1,0 +1,1 @@
+{"private":true,"name":"fahad-portfolio","scripts":{"build":"node bundle.mjs"},"dependencies":{"react":"19.1.1","react-dom":"19.1.1","esbuild":"0.25.9","lucide-react":"0.540.0","react-icons":"5.5.0","@fontsource-variable/montserrat":"5.3.1"}}
